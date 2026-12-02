@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F3F6FC"
+    android:padding="20dp">
+
+    <!-- Header -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="⚡ EnergiQ"
+        android:textColor="#17365D"
+        android:textSize="28sp"
+        android:textStyle="bold" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Electricity Bill History"
+        android:textColor="#718096"
+        android:textSize="14sp"
+        android:layout_marginTop="4dp" />
+
+    <!-- Page Title -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Your Previous Bills"
+        android:textColor="#17365D"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:layout_marginTop="28dp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="View your saved electricity calculations below."
+        android:textColor="#718096"
+        android:textSize="13sp"
+        android:layout_marginTop="5dp" />
+
+    <!-- Bill History List -->
+    <ListView
+        android:id="@+id/listBills"
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:divider="#DCE3EF"
+        android:dividerHeight="10dp"
+        android:paddingTop="15dp"
+        android:clipToPadding="false" />
+
+    <!-- Back Button -->
+    <Button
+        android:id="@+id/btnBack"
+        android:layout_width="match_parent"
+        android:layout_height="55dp"
+        android:text="Back to Calculator"
+        android:textColor="#FFFFFF"
+        android:textStyle="bold"
+        android:backgroundTint="#2563EB"
+        android:layout_marginTop="12dp" />
+
+</LinearLayout>

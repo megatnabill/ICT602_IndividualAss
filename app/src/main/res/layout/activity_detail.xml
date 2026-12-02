@@ -1,0 +1,112 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F3F6FC">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="⚡ EnergiQ"
+            android:textColor="#17365D"
+            android:textSize="28sp"
+            android:textStyle="bold" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Electricity Bill Details"
+            android:textColor="#718096"
+            android:textSize="14sp"
+            android:layout_marginTop="4dp" />
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Bill Information"
+            android:textColor="#17365D"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp" />
+
+        <TextView
+            android:id="@+id/detailMonth"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Month: March"
+            android:textColor="#263B59"
+            android:textSize="17sp"
+            android:layout_marginTop="25dp" />
+
+        <TextView
+            android:id="@+id/detailUsage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Electricity Usage: 250 kWh"
+            android:textColor="#263B59"
+            android:textSize="17sp"
+            android:layout_marginTop="18dp" />
+
+        <TextView
+            android:id="@+id/detailTotal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Total Charges: RM 60.30"
+            android:textColor="#263B59"
+            android:textSize="17sp"
+            android:layout_marginTop="18dp" />
+
+        <TextView
+            android:id="@+id/detailRebate"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Rebate: 5%"
+            android:textColor="#263B59"
+            android:textSize="17sp"
+            android:layout_marginTop="18dp" />
+
+        <TextView
+            android:id="@+id/detailFinalCost"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Final Cost: RM 57.29"
+            android:textColor="#2563EB"
+            android:textSize="23sp"
+            android:textStyle="bold"
+            android:layout_marginTop="25dp" />
+
+        <Button
+            android:id="@+id/btnEdit"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Edit Bill"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#2563EB"
+            android:layout_marginTop="35dp" />
+
+        <Button
+            android:id="@+id/btnDelete"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Delete Bill"
+            android:textColor="#FFFFFF"
+            android:backgroundTint="#DC2626"
+            android:layout_marginTop="12dp" />
+
+        <Button
+            android:id="@+id/btnDetailBack"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Back to History"
+            android:textColor="#17365D"
+            android:backgroundTint="#DCE6F5"
+            android:layout_marginTop="12dp" />
+
+    </LinearLayout>
+</ScrollView>
