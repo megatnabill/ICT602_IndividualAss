@@ -75,7 +75,7 @@
                 android:id="@+id/studentId"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:text="Student ID: 2024442216"
+                android:text="Student ID:2024442216 "
                 android:textColor="#263B59"
                 android:textSize="15sp"
                 android:layout_marginTop="15dp" />
@@ -138,10 +138,11 @@
             android:id="@+id/textWebsite"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:text="GitHub / Application Website: Add your link"
+            android:text="GitHub Repository: https://github.com/megatnabill/ICT602_IndividualAss"
             android:textColor="#2563EB"
             android:textSize="14sp"
             android:autoLink="web"
+            android:linksClickable="true"
             android:layout_marginTop="20dp" />
 
         <TextView
